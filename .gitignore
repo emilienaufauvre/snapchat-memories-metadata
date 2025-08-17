@@ -1,0 +1,5 @@
+downloads/
+memories/
+.venv/
+.idea/
+memories_history.json

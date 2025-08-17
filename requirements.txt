@@ -1,0 +1,5 @@
+python-dateutil~=2.9.0.post0
+requests~=2.32.4
+click~=8.2.1
+pillow~=11.3.0
+piexif~=1.1.3
