@@ -6,7 +6,7 @@
 	<img src="res/snapchat-logo.png" width="200" height="200">
 	<h1>Snapchat memories downloader</h1>
 	<p>
-    <b>Download your snapchat memories and associate metadata.</b>
+    <b>Bulk download of all your Snapchat memories and associated metadata (date/time and GPS coordinates).</b>
 	</p>
 	<br>
 	<br>
